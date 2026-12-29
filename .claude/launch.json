@@ -1,0 +1,2 @@
+{"version":"0.0.1","configurations":[{"name":"yolo-web","runtimeExecutable":"YOLO/.venv/Scripts/python.exe","runtimeArgs":["YOLO/outputs/yolo/app.py"],"port":8000}]}
+

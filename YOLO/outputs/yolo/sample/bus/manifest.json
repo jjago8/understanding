@@ -1,0 +1,83 @@
+{
+  "run_id": "20261229-181104-4484ab",
+  "created_at": "2026-12-29T18:11:05+09:00",
+  "input": {
+    "original_filename": "bus.jpg",
+    "saved_as": "input.jpg",
+    "sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "bytes": 137419,
+    "width": 810,
+    "height": 1080,
+    "exif_orientation_applied": true
+  },
+  "models": {
+    "detect": {
+      "file": "models/yolo26n.pt",
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+    },
+    "segment": {
+      "file": "models/yolo26n-seg.pt",
+      "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f"
+    }
+  },
+  "packages": {
+    "python": "3.14.10",
+    "ultralytics": "8.4.264",
+    "torch": "2.10.0+cpu",
+    "torchvision": "0.25.0+cpu",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "flask": "3.1.3"
+  },
+  "execution": {
+    "location": "local",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_executable": ".venv/Scripts/python.exe",
+    "script": "outputs/yolo/app.py",
+    "script_sha256": "81850949fff7e80f3e32e11b5575e09cd4d4eea7fd41b16360f21bdd7557af30",
+    "output_dir": "outputs/yolo/sample/bus"
+  },
+  "settings": {
+    "imgsz": 640,
+    "device": "cpu",
+    "conf": [
+      0.25,
+      0.5
+    ],
+    "retina_masks": "segment only"
+  },
+  "outputs": [
+    {
+      "task": "detect",
+      "conf": 0.25,
+      "count": 5,
+      "result_image": "detect_conf0.25.jpg",
+      "boxes_json": "detect_conf0.25.json",
+      "inference_ms": 209.1
+    },
+    {
+      "task": "detect",
+      "conf": 0.5,
+      "count": 5,
+      "result_image": "detect_conf0.50.jpg",
+      "boxes_json": "detect_conf0.50.json",
+      "inference_ms": 68.4
+    },
+    {
+      "task": "segment",
+      "conf": 0.25,
+      "count": 5,
+      "result_image": "segment_conf0.25.jpg",
+      "boxes_json": "segment_conf0.25.json",
+      "inference_ms": 246.3
+    },
+    {
+      "task": "segment",
+      "conf": 0.5,
+      "count": 5,
+      "result_image": "segment_conf0.50.jpg",
+      "boxes_json": "segment_conf0.50.json",
+      "inference_ms": 107.0
+    }
+  ]
+}

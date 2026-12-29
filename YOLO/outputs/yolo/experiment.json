@@ -1,0 +1,396 @@
+{
+  "image": "sample/bus/input.jpg",
+  "model": "yolo26n.pt",
+  "device": "cpu",
+  "repeats": 5,
+  "results": [
+    {
+      "imgsz": 640,
+      "conf": 0.1,
+      "median_ms": 61.0,
+      "count": 6,
+      "detections": [
+        {
+          "class_name": "bus",
+          "score": 0.881,
+          "box_xyxy": [
+            0,
+            230,
+            803,
+            751
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.872,
+          "box_xyxy": [
+            49,
+            398,
+            240,
+            902
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.861,
+          "box_xyxy": [
+            223,
+            405,
+            345,
+            861
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.846,
+          "box_xyxy": [
+            670,
+            394,
+            810,
+            879
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.656,
+          "box_xyxy": [
+            0,
+            553,
+            60,
+            871
+          ]
+        },
+        {
+          "class_name": "stop sign",
+          "score": 0.128,
+          "box_xyxy": [
+            0,
+            252,
+            35,
+            326
+          ]
+        }
+      ]
+    },
+    {
+      "imgsz": 640,
+      "conf": 0.25,
+      "median_ms": 60.7,
+      "count": 5,
+      "detections": [
+        {
+          "class_name": "bus",
+          "score": 0.881,
+          "box_xyxy": [
+            0,
+            230,
+            803,
+            751
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.872,
+          "box_xyxy": [
+            49,
+            398,
+            240,
+            902
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.861,
+          "box_xyxy": [
+            223,
+            405,
+            345,
+            861
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.846,
+          "box_xyxy": [
+            670,
+            394,
+            810,
+            879
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.656,
+          "box_xyxy": [
+            0,
+            553,
+            60,
+            871
+          ]
+        }
+      ]
+    },
+    {
+      "imgsz": 640,
+      "conf": 0.5,
+      "median_ms": 58.9,
+      "count": 5,
+      "detections": [
+        {
+          "class_name": "bus",
+          "score": 0.881,
+          "box_xyxy": [
+            0,
+            230,
+            803,
+            751
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.872,
+          "box_xyxy": [
+            49,
+            398,
+            240,
+            902
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.861,
+          "box_xyxy": [
+            223,
+            405,
+            345,
+            861
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.846,
+          "box_xyxy": [
+            670,
+            394,
+            810,
+            879
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.656,
+          "box_xyxy": [
+            0,
+            553,
+            60,
+            871
+          ]
+        }
+      ]
+    },
+    {
+      "imgsz": 1280,
+      "conf": 0.1,
+      "median_ms": 234.7,
+      "count": 7,
+      "detections": [
+        {
+          "class_name": "person",
+          "score": 0.823,
+          "box_xyxy": [
+            225,
+            403,
+            353,
+            862
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.79,
+          "box_xyxy": [
+            667,
+            436,
+            810,
+            881
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.729,
+          "box_xyxy": [
+            50,
+            400,
+            229,
+            896
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.614,
+          "box_xyxy": [
+            0,
+            553,
+            67,
+            872
+          ]
+        },
+        {
+          "class_name": "bus",
+          "score": 0.594,
+          "box_xyxy": [
+            24,
+            226,
+            775,
+            685
+          ]
+        },
+        {
+          "class_name": "stop sign",
+          "score": 0.304,
+          "box_xyxy": [
+            0,
+            254,
+            34,
+            326
+          ]
+        },
+        {
+          "class_name": "handbag",
+          "score": 0.129,
+          "box_xyxy": [
+            256,
+            644,
+            291,
+            690
+          ]
+        }
+      ]
+    },
+    {
+      "imgsz": 1280,
+      "conf": 0.25,
+      "median_ms": 223.9,
+      "count": 6,
+      "detections": [
+        {
+          "class_name": "person",
+          "score": 0.823,
+          "box_xyxy": [
+            225,
+            403,
+            353,
+            862
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.79,
+          "box_xyxy": [
+            667,
+            436,
+            810,
+            881
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.729,
+          "box_xyxy": [
+            50,
+            400,
+            229,
+            896
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.614,
+          "box_xyxy": [
+            0,
+            553,
+            67,
+            872
+          ]
+        },
+        {
+          "class_name": "bus",
+          "score": 0.594,
+          "box_xyxy": [
+            24,
+            226,
+            775,
+            685
+          ]
+        },
+        {
+          "class_name": "stop sign",
+          "score": 0.304,
+          "box_xyxy": [
+            0,
+            254,
+            34,
+            326
+          ]
+        }
+      ]
+    },
+    {
+      "imgsz": 1280,
+      "conf": 0.5,
+      "median_ms": 256.6,
+      "count": 5,
+      "detections": [
+        {
+          "class_name": "person",
+          "score": 0.823,
+          "box_xyxy": [
+            225,
+            403,
+            353,
+            862
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.79,
+          "box_xyxy": [
+            667,
+            436,
+            810,
+            881
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.729,
+          "box_xyxy": [
+            50,
+            400,
+            229,
+            896
+          ]
+        },
+        {
+          "class_name": "person",
+          "score": 0.614,
+          "box_xyxy": [
+            0,
+            553,
+            67,
+            872
+          ]
+        },
+        {
+          "class_name": "bus",
+          "score": 0.594,
+          "box_xyxy": [
+            24,
+            226,
+            775,
+            685
+          ]
+        }
+      ]
+    }
+  ]
+}
