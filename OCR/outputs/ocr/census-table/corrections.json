@@ -1,0 +1,6 @@
+[
+  {"row": "Philippine Islands", "column": "population_1910", "before": "17635426", "after": "7635426", "status": "수정", "reason": "각주 번호 ¹이 숫자에 붙어 읽힘 (AI 확대 대조)"},
+  {"row": "Philippine Islands", "column": "note", "before": "", "after": "1: Population in 1903", "status": "수정", "reason": "원본의 각주 ¹"},
+  {"row": "Panama Canal Zone", "column": "population_1910", "before": "262810", "after": "62810", "status": "수정", "reason": "각주 번호 ²가 숫자에 붙어 읽힘 (AI 확대 대조)"},
+  {"row": "Panama Canal Zone", "column": "note", "before": "", "after": "2: Population in 1912", "status": "수정", "reason": "원본의 각주 ²"}
+]

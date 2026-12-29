@@ -1,0 +1,385 @@
+﻿row,column,value,ocr_line_id,ocr_text,x1,y1,x2,y2,status
+Bills discounted / 1934 Jan. 31,date,Jan. 31,20,1934—Jan.31,45,275,156,292,OCR 그대로
+Bills discounted / 1934 Jan. 31,total,82732,21,"82,732",296,273,353,294,OCR 그대로
+Bills discounted / 1934 Jan. 31,within_15_days,61744,22,"61,744",387,273,445,295,OCR 그대로
+Bills discounted / 1934 Jan. 31,days_16_30,7341,23,"7,341",483,271,534,293,OCR 그대로
+Bills discounted / 1934 Jan. 31,days_31_60,9730,24,"9,730",573,271,622,293,OCR 그대로
+Bills discounted / 1934 Jan. 31,days_61_90,3245,25,"3,245",661,271,712,293,OCR 그대로
+Bills discounted / 1934 Jan. 31,days_91_to_6m,619,26,619,768,272,799,292,OCR 그대로
+Bills discounted / 1934 Jan. 31,over_6_months,53,27,53,872,272,897,294,OCR 그대로
+Bills discounted / 1934 Feb. 28,date,Feb. 28,28,Feb. 28,95,291,161,309,OCR 그대로
+Bills discounted / 1934 Feb. 28,total,64390,29,"64,390",296,290,353,311,OCR 그대로
+Bills discounted / 1934 Feb. 28,within_15_days,51491,30,"51,491",388,290,445,311,OCR 그대로
+Bills discounted / 1934 Feb. 28,days_16_30,2700,31,"2,700",484,288,533,310,OCR 그대로
+Bills discounted / 1934 Feb. 28,days_31_60,5519,32,"5,519",574,287,621,309,OCR 그대로
+Bills discounted / 1934 Feb. 28,days_61_90,4285,33,"4,285",660,286,712,310,OCR 그대로
+Bills discounted / 1934 Feb. 28,days_91_to_6m,358,34,358,767,289,799,309,OCR 그대로
+Bills discounted / 1934 Feb. 28,over_6_months,37,35,37,872,289,897,310,OCR 그대로
+Bills discounted / 1934 Mür. 28,date,Mar. 28,36,Mür. 28,94,306,164,327,수정
+Bills discounted / 1934 Mür. 28,total,52579,37,"52,579",296,305,353,330,OCR 그대로
+Bills discounted / 1934 Mür. 28,within_15_days,37565,38,"37,565",388,307,446,328,OCR 그대로
+Bills discounted / 1934 Mür. 28,days_16_30,2854,39,"2,854",484,305,534,327,OCR 그대로
+Bills discounted / 1934 Mür. 28,days_31_60,5081,40,"5,081",575,306,621,325,OCR 그대로
+Bills discounted / 1934 Mür. 28,days_61_90,6782,41,"6,782",662,304,712,326,OCR 그대로
+Bills discounted / 1934 Mür. 28,days_91_to_6m,263,42,263,768,305,800,327,OCR 그대로
+Bills discounted / 1934 Mür. 28,over_6_months,34,43,34,872,306,897,327,OCR 그대로
+Bills discounted / 1934 Apr. 25,date,Apr. 25,44,Apr. 25.,94,323,164,344,OCR 그대로
+Bills discounted / 1934 Apr. 25,total,40313,45,"40,313",296,323,353,345,OCR 그대로
+Bills discounted / 1934 Apr. 25,within_15_days,30146,46,"30,146",388,323,445,345,OCR 그대로
+Bills discounted / 1934 Apr. 25,days_16_30,1880,47,"1,880",484,322,534,344,OCR 그대로
+Bills discounted / 1934 Apr. 25,days_31_60,6814,48,"6,814",573,322,622,344,OCR 그대로
+Bills discounted / 1934 Apr. 25,days_61_90,1251,49,"1,251",662,321,711,344,OCR 그대로
+Bills discounted / 1934 Apr. 25,days_91_to_6m,181,50,181,768,322,800,344,OCR 그대로
+Bills discounted / 1934 Apr. 25,over_6_months,41,51,41,872,323,897,344,OCR 그대로
+Bills discounted / 1934 May 30,date,May 30,52,May 30.,94,356,164,377,OCR 그대로
+Bills discounted / 1934 May 30,total,33700,53,"33,700",295,356,352,377,OCR 그대로
+Bills discounted / 1934 May 30,within_15_days,26540,54,"26,540",388,357,445,378,OCR 그대로
+Bills discounted / 1934 May 30,days_16_30,2474,55,"2,474",483,355,534,378,OCR 그대로
+Bills discounted / 1934 May 30,days_31_60,1893,56,"1,893",573,355,622,377,OCR 그대로
+Bills discounted / 1934 May 30,days_61_90,2497,57,"2,497",662,354,712,377,OCR 그대로
+Bills discounted / 1934 May 30,days_91_to_6m,274,58,274,768,355,800,377,OCR 그대로
+Bills discounted / 1934 May 30,over_6_months,22,59,22,872,355,897,377,OCR 그대로
+Bills discounted / 1934 June 27,date,June 27,60,June 27,94,375,161,393,OCR 그대로
+Bills discounted / 1934 June 27,total,27015,61,"27,015",296,374,353,395,OCR 그대로
+Bills discounted / 1934 June 27,within_15_days,18766,62,"18,766",389,374,445,395,OCR 그대로
+Bills discounted / 1934 June 27,days_16_30,1392,63,"1,392",483,369,535,395,OCR 그대로
+Bills discounted / 1934 June 27,days_31_60,1268,64,"1,268",574,373,621,392,OCR 그대로
+Bills discounted / 1934 June 27,days_61_90,5276,65,"5,276",662,372,712,394,OCR 그대로
+Bills discounted / 1934 June 27,days_91_to_6m,309,66,309,768,373,799,393,OCR 그대로
+Bills discounted / 1934 June 27,over_6_months,4,67,4,881,376,895,392,OCR 그대로
+Bills discounted / 1934 July 25,date,July 25,68,July 25.,95,392,160,410,OCR 그대로
+Bills discounted / 1934 July 25,total,21298,69,"21,298",295,390,352,411,OCR 그대로
+Bills discounted / 1934 July 25,within_15_days,14499,70,"14,499",388,390,445,411,OCR 그대로
+Bills discounted / 1934 July 25,days_16_30,639,71,639,501,389,533,409,OCR 그대로
+Bills discounted / 1934 July 25,days_31_60,5102,72,"5,102",573,389,622,411,OCR 그대로
+Bills discounted / 1934 July 25,days_61_90,905,73,905,679,389,711,409,OCR 그대로
+Bills discounted / 1934 July 25,days_91_to_6m,143,74,143,768,389,799,409,OCR 그대로
+Bills discounted / 1934 July 25,over_6_months,10,75,10,872,389,897,410,OCR 그대로
+Bills discounted / 1934 Aug. 29,date,Aug. 29,76,Aug. 29,94,407,164,428,OCR 그대로
+Bills discounted / 1934 Aug. 29,total,21007,77,"21,007",296,407,353,429,OCR 그대로
+Bills discounted / 1934 Aug. 29,within_15_days,17667,78,"17,667",388,407,445,429,OCR 그대로
+Bills discounted / 1934 Aug. 29,days_16_30,1584,79,"1,584",483,404,535,430,OCR 그대로
+Bills discounted / 1934 Aug. 29,days_31_60,811,80,811,589,406,621,426,OCR 그대로
+Bills discounted / 1934 Aug. 29,days_61_90,884,81,884,678,404,713,427,OCR 그대로
+Bills discounted / 1934 Aug. 29,days_91_to_6m,55,82,55,774,406,800,428,OCR 그대로
+Bills discounted / 1934 Aug. 29,over_6_months,6,83,6,880,407,896,428,OCR 그대로
+Bills discounted / 1934 Sept. 26,date,Sept. 26,84,Sept. 26.,92,438,168,463,OCR 그대로
+Bills discounted / 1934 Sept. 26,total,20314,85,"20,314",296,440,353,462,OCR 그대로
+Bills discounted / 1934 Sept. 26,within_15_days,13767,86,"13,707",389,440,445,462,수정
+Bills discounted / 1934 Sept. 26,days_16_30,770,87,770,501,438,534,461,OCR 그대로
+Bills discounted / 1934 Sept. 26,days_31_60,495,88,495,588,437,623,461,OCR 그대로
+Bills discounted / 1934 Sept. 26,days_61_90,5251,89,"5,251",663,438,711,461,OCR 그대로
+Bills discounted / 1934 Sept. 26,days_91_to_6m,27,90,27,774,437,799,460,OCR 그대로
+Bills discounted / 1934 Sept. 26,over_6_months,4,91,4,881,439,897,460,OCR 그대로
+Bills discounted / 1934 Oct. 31,date,Oct. 31,92,Oct. 31.,96,459,160,477,OCR 그대로
+Bills discounted / 1934 Oct. 31,total,10985,93,"10,985",298,459,352,477,OCR 그대로
+Bills discounted / 1934 Oct. 31,within_15_days,8577,94,"8,577",396,459,444,478,OCR 그대로
+Bills discounted / 1934 Oct. 31,days_16_30,728,95,728,501,456,533,476,OCR 그대로
+Bills discounted / 1934 Oct. 31,days_31_60,1178,96,"1,178",573,456,622,478,OCR 그대로
+Bills discounted / 1934 Oct. 31,days_61_90,347,97,347,679,456,711,476,OCR 그대로
+Bills discounted / 1934 Oct. 31,days_91_to_6m,153,98,153,769,456,799,477,OCR 그대로
+Bills discounted / 1934 Oct. 31,over_6_months,2,99,2,882,458,895,476,OCR 그대로
+Bills discounted / 1934 Nov. 28,date,Nov. 28,100,Nov. 28,95,475,163,493,OCR 그대로
+Bills discounted / 1934 Nov. 28,total,11872,101,"11,872",297,471,354,496,OCR 그대로
+Bills discounted / 1934 Nov. 28,within_15_days,9884,102,"9,884",393,472,445,497,OCR 그대로
+Bills discounted / 1934 Nov. 28,days_16_30,866,103,866,501,473,534,493,OCR 그대로
+Bills discounted / 1934 Nov. 28,days_31_60,398,104,398,590,473,622,493,OCR 그대로
+Bills discounted / 1934 Nov. 28,days_61_90,699,105,699,679,473,711,493,OCR 그대로
+Bills discounted / 1934 Nov. 28,days_91_to_6m,25,106,25,776,474,798,492,OCR 그대로
+Bills discounted / 1934 Nov. 28,over_6_months,,,,808,475,925,495,원본 빈칸
+Bills discounted / 1934 Dec. 26,date,Dec. 26,107,Dec. 26.,94,491,163,512,OCR 그대로
+Bills discounted / 1934 Dec. 26,total,9281,108,"9,281",303,491,353,514,OCR 그대로
+Bills discounted / 1934 Dec. 26,within_15_days,7281,109,"7,281",396,491,445,514,OCR 그대로
+Bills discounted / 1934 Dec. 26,days_16_30,404,110,404,500,489,535,512,OCR 그대로
+Bills discounted / 1934 Dec. 26,days_31_60,884,111,884,590,490,623,512,OCR 그대로
+Bills discounted / 1934 Dec. 26,days_61_90,638,112,638,679,490,712,510,OCR 그대로
+Bills discounted / 1934 Dec. 26,days_91_to_6m,74,113,74,775,489,800,511,OCR 그대로
+Bills discounted / 1934 Dec. 26,over_6_months,,,,808,491,925,511,원본 빈칸
+Bills discounted / 1935 Jan. 30,date,Jan. 30,114,1935—Jan. 30.,45,522,160,546,OCR 그대로
+Bills discounted / 1935 Jan. 30,total,7058,115,"7,058",304,523,354,545,OCR 그대로
+Bills discounted / 1935 Jan. 30,within_15_days,5416,116,"5,416",396,524,446,547,OCR 그대로
+Bills discounted / 1935 Jan. 30,days_16_30,627,117,627,501,522,534,544,OCR 그대로
+Bills discounted / 1935 Jan. 30,days_31_60,635,118,635,591,522,622,543,OCR 그대로
+Bills discounted / 1935 Jan. 30,days_61_90,358,119,358,678,521,713,544,OCR 그대로
+Bills discounted / 1935 Jan. 30,days_91_to_6m,22,120,22,775,522,800,543,OCR 그대로
+Bills discounted / 1935 Jan. 30,over_6_months,,,,808,522,925,542,원본 빈칸
+Bills discounted / 1935 Feb. 27,date,Feb. 27,121,Feb. 27,95,542,161,561,OCR 그대로
+Bills discounted / 1935 Feb. 27,total,6464,122,"6,464",305,542,353,562,OCR 그대로
+Bills discounted / 1935 Feb. 27,within_15_days,4353,123,"4,353",394,539,446,564,OCR 그대로
+Bills discounted / 1935 Feb. 27,days_16_30,880,124,880,501,541,533,561,OCR 그대로
+Bills discounted / 1935 Feb. 27,days_31_60,332,125,332,591,540,623,561,OCR 그대로
+Bills discounted / 1935 Feb. 27,days_61_90,671,126,671,679,540,711,561,OCR 그대로
+Bills discounted / 1935 Feb. 27,days_91_to_6m,216,127,216,768,539,800,562,OCR 그대로
+Bills discounted / 1935 Feb. 27,over_6_months,12,128,12,872,539,897,562,OCR 그대로
+Bills discounted / 1935 Mar. 27,date,Mar. 27,129,Mar. 27,94,558,165,579,OCR 그대로
+Bills discounted / 1935 Mar. 27,total,7678,130,"7,678",303,555,354,580,OCR 그대로
+Bills discounted / 1935 Mar. 27,within_15_days,5533,131,"5,533",396,559,445,581,OCR 그대로
+Bills discounted / 1935 Mar. 27,days_16_30,244,132,244,501,558,533,578,OCR 그대로
+Bills discounted / 1935 Mar. 27,days_31_60,170,133,170,591,557,622,578,OCR 그대로
+Bills discounted / 1935 Mar. 27,days_61_90,1639,134,"1,639",662,557,712,579,OCR 그대로
+Bills discounted / 1935 Mar. 27,days_91_to_6m,77,135,77,775,559,799,578,OCR 그대로
+Bills discounted / 1935 Mar. 27,over_6_months,15,136,15,873,559,897,578,OCR 그대로
+Bills discounted / 1935 Apr. 24,date,Apr. 24,137,Apr. 24.,94,575,164,597,OCR 그대로
+Bills discounted / 1935 Apr. 24,total,6824,138,"6,824",304,575,354,598,OCR 그대로
+Bills discounted / 1935 Apr. 24,within_15_days,4582,139,"4,582",394,573,446,599,OCR 그대로
+Bills discounted / 1935 Apr. 24,days_16_30,176,140,176,502,574,535,596,OCR 그대로
+Bills discounted / 1935 Apr. 24,days_31_60,1530,141,"1,530",573,574,623,596,OCR 그대로
+Bills discounted / 1935 Apr. 24,days_61_90,390,142,390,678,573,713,596,OCR 그대로
+Bills discounted / 1935 Apr. 24,days_91_to_6m,113,143,113,768,575,799,595,OCR 그대로
+Bills discounted / 1935 Apr. 24,over_6_months,33,144,33,872,575,898,596,OCR 그대로
+Bills discounted / 1935 May 29,date,May 29,145,May 29,92,606,165,631,OCR 그대로
+Bills discounted / 1935 May 29,total,8286,146,"8,286",304,608,354,630,OCR 그대로
+Bills discounted / 1935 May 29,within_15_days,6176,147,"6,176",396,608,446,630,OCR 그대로
+Bills discounted / 1935 May 29,days_16_30,821,148,821,501,607,533,627,OCR 그대로
+Bills discounted / 1935 May 29,days_31_60,398,149,398,589,605,623,629,OCR 그대로
+Bills discounted / 1935 May 29,days_61_90,649,150,649,679,606,712,628,OCR 그대로
+Bills discounted / 1935 May 29,days_91_to_6m,226,151,226,768,606,800,628,OCR 그대로
+Bills discounted / 1935 May 29,over_6_months,16,152,16,873,607,898,628,OCR 그대로
+Bills discounted / 1935 June 26,date,June 26,153,June 26.,95,626,163,644,OCR 그대로
+Bills discounted / 1935 June 26,total,7137,154,"7,137",305,626,353,646,OCR 그대로
+Bills discounted / 1935 June 26,within_15_days,5070,155,"5,070",397,627,445,647,OCR 그대로
+Bills discounted / 1935 June 26,days_16_30,412,156,412,501,624,533,644,OCR 그대로
+Bills discounted / 1935 June 26,days_31_60,110,157,110,591,625,623,644,OCR 그대로
+Bills discounted / 1935 June 26,days_61_90,1294,158,"1,294",662,623,712,646,OCR 그대로
+Bills discounted / 1935 June 26,days_91_to_6m,235,159,235,768,624,799,644,OCR 그대로
+Bills discounted / 1935 June 26,over_6_months,16,160,16,873,625,898,647,OCR 그대로
+Bills discounted / 1935 July 31,date,July 31,161,July 31,94,641,161,663,OCR 그대로
+Bills discounted / 1935 July 31,total,6570,162,"6,570",304,641,354,664,OCR 그대로
+Bills discounted / 1935 July 31,within_15_days,4386,163,"4,386",394,640,446,665,OCR 그대로
+Bills discounted / 1935 July 31,days_16_30,617,164,617,502,641,533,662,OCR 그대로
+Bills discounted / 1935 July 31,days_31_60,876,165,876,591,641,623,662,OCR 그대로
+Bills discounted / 1935 July 31,days_61_90,468,166,468,678,639,713,663,OCR 그대로
+Bills discounted / 1935 July 31,days_91_to_6m,218,167,218,768,641,799,662,OCR 그대로
+Bills discounted / 1935 July 31,over_6_months,5,168,5,881,642,897,663,OCR 그대로
+Bills discounted / 1935 Aug. 28,date,Aug. 28,169,Aug. 28,94,659,164,680,OCR 그대로
+Bills discounted / 1935 Aug. 28,total,9409,170,"9,409",303,656,354,682,OCR 그대로
+Bills discounted / 1935 Aug. 28,within_15_days,7025,171,"7,025",394,656,446,682,OCR 그대로
+Bills discounted / 1935 Aug. 28,days_16_30,916,172,916,501,659,533,679,OCR 그대로
+Bills discounted / 1935 Aug. 28,days_31_60,564,173,564,591,658,622,679,OCR 그대로
+Bills discounted / 1935 Aug. 28,days_61_90,776,174,776,678,657,713,680,OCR 그대로
+Bills discounted / 1935 Aug. 28,days_91_to_6m,124,175,124,768,658,800,680,OCR 그대로
+Bills discounted / 1935 Aug. 28,over_6_months,4,176,4,881,658,897,679,OCR 그대로
+Bills discounted / 1935 Sept. 25,date,Sept. 25,177,Sept. 25.,94,691,167,712,OCR 그대로
+Bills discounted / 1935 Sept. 25,total,9547,178,"9,547",303,692,354,714,OCR 그대로
+Bills discounted / 1935 Sept. 25,within_15_days,7508,179,"7,508",396,692,446,714,OCR 그대로
+Bills discounted / 1935 Sept. 25,days_16_30,340,180,340,501,691,533,711,OCR 그대로
+Bills discounted / 1935 Sept. 25,days_31_60,303,181,303,590,691,623,713,OCR 그대로
+Bills discounted / 1935 Sept. 25,days_61_90,1325,182,"1,325",663,692,711,711,OCR 그대로
+Bills discounted / 1935 Sept. 25,days_91_to_6m,71,183,71,774,691,799,712,OCR 그대로
+Bills discounted / 1935 Sept. 25,over_6_months,,,,808,691,925,711,원본 빈칸
+Bills discounted / 1935 Oct. 30,date,Oct. 30,184,Oct. 30.,95,708,161,729,OCR 그대로
+Bills discounted / 1935 Oct. 30,total,6128,185,"6,128",304,710,352,729,OCR 그대로
+Bills discounted / 1935 Oct. 30,within_15_days,3749,186,"3,749",395,708,446,730,OCR 그대로
+Bills discounted / 1935 Oct. 30,days_16_30,597,187,597,501,708,533,728,OCR 그대로
+Bills discounted / 1935 Oct. 30,days_31_60,876,188,876,590,708,623,730,OCR 그대로
+Bills discounted / 1935 Oct. 30,days_61_90,247,189,247,679,708,711,728,OCR 그대로
+Bills discounted / 1935 Oct. 30,days_91_to_6m,649,190,649,766,706,800,729,OCR 그대로
+Bills discounted / 1935 Oct. 30,over_6_months,10,191,10,873,707,897,729,OCR 그대로
+Bills discounted / 1935 Nov. 27,date,Nov. 27,192,Nov. 27,95,726,163,744,OCR 그대로
+Bills discounted / 1935 Nov. 27,total,6032,193,"6,032",304,725,354,748,OCR 그대로
+Bills discounted / 1935 Nov. 27,within_15_days,3761,194,"3,761",395,725,445,748,OCR 그대로
+Bills discounted / 1935 Nov. 27,days_16_30,784,195,784,501,724,534,747,OCR 그대로
+Bills discounted / 1935 Nov. 27,days_31_60,231,196,231,590,725,621,746,OCR 그대로
+Bills discounted / 1935 Nov. 27,days_61_90,118,197,118,679,724,711,744,OCR 그대로
+Bills discounted / 1935 Nov. 27,days_91_to_6m,1136,198,"1,136",750,724,800,747,OCR 그대로
+Bills discounted / 1935 Nov. 27,over_6_months,2,199,28,879,725,897,763,수정
+Bills discounted / 1935 Dec. 31,date,Dec. 31,200,Dec. 31,95,743,162,762,OCR 그대로
+Bills discounted / 1935 Dec. 31,total,4672,201,"4,672",303,742,354,765,OCR 그대로
+Bills discounted / 1935 Dec. 31,within_15_days,2115,202,"2,115",395,743,445,766,OCR 그대로
+Bills discounted / 1935 Dec. 31,days_16_30,185,203,185,502,741,535,764,OCR 그대로
+Bills discounted / 1935 Dec. 31,days_31_60,176,204,176,589,740,624,764,OCR 그대로
+Bills discounted / 1935 Dec. 31,days_61_90,1628,205,"1,628",662,741,712,764,OCR 그대로
+Bills discounted / 1935 Dec. 31,days_91_to_6m,560,206,560,768,742,800,765,OCR 그대로
+Bills discounted / 1935 Dec. 31,over_6_months,8,,,808,743,925,763,수정
+Bills bought / 1934 Jan. 31,date,Jan. 31,208,1934Jan.31,46,794,158,811,OCR 그대로
+Bills bought / 1934 Jan. 31,total,111397,209,"111,397",289,792,353,813,OCR 그대로
+Bills bought / 1934 Jan. 31,within_15_days,33092,210,"33,092",388,792,446,813,OCR 그대로
+Bills bought / 1934 Jan. 31,days_16_30,31661,211,"31,661",476,791,533,813,OCR 그대로
+Bills bought / 1934 Jan. 31,days_31_60,29153,212,"29,153",565,791,622,813,OCR 그대로
+Bills bought / 1934 Jan. 31,days_61_90,17431,213,"17,431",654,790,710,812,OCR 그대로
+Bills bought / 1934 Jan. 31,days_91_to_6m,60,214,60,773,789,803,814,OCR 그대로
+Bills bought / 1934 Jan. 31,over_6_months,,,,808,794,925,814,원본 빈칸
+Bills bought / 1934 Feb. 28,date,Feb. 28,215,Feb. 28.,93,807,165,831,OCR 그대로
+Bills bought / 1934 Feb. 28,total,62345,216,"62,345",296,809,353,830,OCR 그대로
+Bills bought / 1934 Feb. 28,within_15_days,26462,217,"26,462",389,809,446,830,OCR 그대로
+Bills bought / 1934 Feb. 28,days_16_30,9399,218,"9,399",484,810,533,829,OCR 그대로
+Bills bought / 1934 Feb. 28,days_31_60,19623,219,"19,623",566,808,622,830,OCR 그대로
+Bills bought / 1934 Feb. 28,days_61_90,6861,220,"6, 861",662,809,710,828,OCR 그대로
+Bills bought / 1934 Feb. 28,days_91_to_6m,,,,720,807,808,827,원본 빈칸
+Bills bought / 1934 Feb. 28,over_6_months,,,,808,807,925,827,원본 빈칸
+Bills bought / 1934 Mar. 28,date,Mar. 28,221,Mar. 28.,95,825,166,847,OCR 그대로
+Bills bought / 1934 Mar. 28,total,29359,222,"29,359",297,825,353,847,OCR 그대로
+Bills bought / 1934 Mar. 28,within_15_days,13712,223,"13,712",389,825,446,848,OCR 그대로
+Bills bought / 1934 Mar. 28,days_16_30,6634,224,"6,634",484,826,532,846,OCR 그대로
+Bills bought / 1934 Mar. 28,days_31_60,7381,225,"7,381",570,823,621,848,OCR 그대로
+Bills bought / 1934 Mar. 28,days_61_90,1632,226,"1,632",662,825,711,845,OCR 그대로
+Bills bought / 1934 Mar. 28,days_91_to_6m,,,,720,825,808,845,원본 빈칸
+Bills bought / 1934 Mar. 28,over_6_months,,,,808,825,925,845,원본 빈칸
+Bills bought / 1934 Apr. 25,date,Apr. 25,227,Apr. 25.,95,843,164,865,OCR 그대로
+Bills bought / 1934 Apr. 25,total,10163,228,"10,163",297,842,353,865,OCR 그대로
+Bills bought / 1934 Apr. 25,within_15_days,4111,229,"4,111",394,843,445,866,OCR 그대로
+Bills bought / 1934 Apr. 25,days_16_30,2048,230,"2,048",484,841,534,865,OCR 그대로
+Bills bought / 1934 Apr. 25,days_31_60,298,231,298,590,842,623,865,OCR 그대로
+Bills bought / 1934 Apr. 25,days_61_90,3706,232,"3,706",661,841,712,864,OCR 그대로
+Bills bought / 1934 Apr. 25,days_91_to_6m,,,,720,843,808,863,원본 빈칸
+Bills bought / 1934 Apr. 25,over_6_months,,,,808,843,925,863,원본 빈칸
+Bills bought / 1934 May 30,date,May 30,233,May 30.,95,876,165,897,OCR 그대로
+Bills bought / 1934 May 30,total,5178,234,"5,178",304,876,354,898,OCR 그대로
+Bills bought / 1934 May 30,within_15_days,2571,235,"2,571",396,876,445,898,OCR 그대로
+Bills bought / 1934 May 30,days_16_30,198,236,198,501,876,533,896,OCR 그대로
+Bills bought / 1934 May 30,days_31_60,1638,237,"1,638",573,875,622,898,OCR 그대로
+Bills bought / 1934 May 30,days_61_90,771,238,771,679,876,711,896,OCR 그대로
+Bills bought / 1934 May 30,days_91_to_6m,,,,720,876,808,896,원본 빈칸
+Bills bought / 1934 May 30,over_6_months,,,,808,876,925,896,원본 빈칸
+Bills bought / 1934 June 27,date,June 27,239,June 27,95,895,161,913,OCR 그대로
+Bills bought / 1934 June 27,total,5215,240,"5,215",305,894,353,913,OCR 그대로
+Bills bought / 1934 June 27,within_15_days,1411,241,"1,411",396,894,445,916,OCR 그대로
+Bills bought / 1934 June 27,days_16_30,2762,242,"2,762",484,893,534,915,OCR 그대로
+Bills bought / 1934 June 27,days_31_60,844,243,844,589,893,621,913,OCR 그대로
+Bills bought / 1934 June 27,days_61_90,198,244,198,680,893,711,913,OCR 그대로
+Bills bought / 1934 June 27,days_91_to_6m,,,,720,895,808,915,원본 빈칸
+Bills bought / 1934 June 27,over_6_months,,,,808,895,925,915,원본 빈칸
+Bills bought / 1934 July 25,date,July 25,245,July 25.,94,910,162,931,OCR 그대로
+Bills bought / 1934 July 25,total,5271,246,"5,271",305,911,352,930,OCR 그대로
+Bills bought / 1934 July 25,within_15_days,654,247,654,412,910,445,930,OCR 그대로
+Bills bought / 1934 July 25,days_16_30,473,248,473,500,910,533,930,OCR 그대로
+Bills bought / 1934 July 25,days_31_60,1511,249,"1,511",573,909,622,931,OCR 그대로
+Bills bought / 1934 July 25,days_61_90,2633,250,"2,633",662,908,711,930,OCR 그대로
+Bills bought / 1934 July 25,days_91_to_6m,,,,720,910,808,930,원본 빈칸
+Bills bought / 1934 July 25,over_6_months,,,,808,910,925,930,원본 빈칸
+Bills bought / 1934 Aug. 29,date,Aug. 29,251,Aug. 29.,96,928,164,947,OCR 그대로
+Bills bought / 1934 Aug. 29,total,5247,252,"5,247",304,926,353,949,OCR 그대로
+Bills bought / 1934 Aug. 29,within_15_days,3594,253,"3,594",395,926,446,949,OCR 그대로
+Bills bought / 1934 Aug. 29,days_16_30,456,254,456,499,925,535,949,OCR 그대로
+Bills bought / 1934 Aug. 29,days_31_60,741,255,741,589,926,622,949,OCR 그대로
+Bills bought / 1934 Aug. 29,days_61_90,456,256,456,679,926,711,947,OCR 그대로
+Bills bought / 1934 Aug. 29,days_91_to_6m,,,,720,928,808,948,원본 빈칸
+Bills bought / 1934 Aug. 29,over_6_months,,,,808,928,925,948,원본 빈칸
+Bills bought / 1934 Sept. 26,date,Sept. 26,257,Sept. 26.,96,961,167,979,OCR 그대로
+Bills bought / 1934 Sept. 26,total,5812,258,"5,812",305,960,353,979,OCR 그대로
+Bills bought / 1934 Sept. 26,within_15_days,149,259,149,413,959,445,979,OCR 그대로
+Bills bought / 1934 Sept. 26,days_16_30,3703,260,"3,703",483,958,533,981,OCR 그대로
+Bills bought / 1934 Sept. 26,days_31_60,349,261,349,588,957,623,980,OCR 그대로
+Bills bought / 1934 Sept. 26,days_61_90,1611,262,"1,611",662,957,710,979,OCR 그대로
+Bills bought / 1934 Sept. 26,days_91_to_6m,,,,720,961,808,981,원본 빈칸
+Bills bought / 1934 Sept. 26,over_6_months,,,,808,961,925,981,원본 빈칸
+Bills bought / 1934 Oct. 31,date,Oct. 31,263,Oct. 31.,97,977,160,995,OCR 그대로
+Bills bought / 1934 Oct. 31,total,6082,264,"6,082",305,977,353,995,OCR 그대로
+Bills bought / 1934 Oct. 31,within_15_days,1101,265,"1,101",396,977,444,996,OCR 그대로
+Bills bought / 1934 Oct. 31,days_16_30,684,266,684,500,976,533,995,OCR 그대로
+Bills bought / 1934 Oct. 31,days_31_60,486,267,486,590,975,622,995,OCR 그대로
+Bills bought / 1934 Oct. 31,days_61_90,3811,268,"3,811",662,975,711,997,OCR 그대로
+Bills bought / 1934 Oct. 31,days_91_to_6m,,,,720,977,808,997,원본 빈칸
+Bills bought / 1934 Oct. 31,over_6_months,,,,808,977,925,997,원본 빈칸
+Bills bought / 1934 Nov. 28,date,Nov. 28,269,Nov. 28.,93,991,167,1014,OCR 그대로
+Bills bought / 1934 Nov. 28,total,5683,270,"5,683",305,993,352,1012,OCR 그대로
+Bills bought / 1934 Nov. 28,within_15_days,2745,271,"2,745",397,993,444,1012,OCR 그대로
+Bills bought / 1934 Nov. 28,days_16_30,250,272,250,501,992,533,1012,OCR 그대로
+Bills bought / 1934 Nov. 28,days_31_60,1799,273,"1,799",573,991,622,1013,OCR 그대로
+Bills bought / 1934 Nov. 28,days_61_90,889,274,889,678,992,711,1012,OCR 그대로
+Bills bought / 1934 Nov. 28,days_91_to_6m,,,,720,991,808,1011,원본 빈칸
+Bills bought / 1934 Nov. 28,over_6_months,,,,808,991,925,1011,원본 빈칸
+Bills bought / 1934 Dec. 26,date,Dec. 26,275,Dec. 26,95,1009,164,1030,OCR 그대로
+Bills bought / 1934 Dec. 26,total,5611,276,"5,611",303,1008,352,1031,OCR 그대로
+Bills bought / 1934 Dec. 26,within_15_days,1165,277,"1,165",393,1007,446,1033,OCR 그대로
+Bills bought / 1934 Dec. 26,days_16_30,695,278,695,501,1008,534,1030,OCR 그대로
+Bills bought / 1934 Dec. 26,days_31_60,1027,279,"1,027",573,1008,621,1030,OCR 그대로
+Bills bought / 1934 Dec. 26,days_61_90,2724,280,"2,724",661,1005,713,1031,OCR 그대로
+Bills bought / 1934 Dec. 26,days_91_to_6m,,,,720,1009,808,1029,원본 빈칸
+Bills bought / 1934 Dec. 26,over_6_months,,,,808,1009,925,1029,원본 빈칸
+Bills bought / 1935 Jan. 30,date,Jan. 30,281,1935—Jan.30.,46,1040,159,1061,OCR 그대로
+Bills bought / 1935 Jan. 30,total,5538,282,"5,538",305,1042,352,1062,OCR 그대로
+Bills bought / 1935 Jan. 30,within_15_days,657,283,657,411,1040,446,1064,OCR 그대로
+Bills bought / 1935 Jan. 30,days_16_30,1506,284,"1,506",484,1040,534,1063,OCR 그대로
+Bills bought / 1935 Jan. 30,days_31_60,386,285,386,588,1039,623,1063,OCR 그대로
+Bills bought / 1935 Jan. 30,days_61_90,2989,286,"2,989",661,1039,711,1063,OCR 그대로
+Bills bought / 1935 Jan. 30,days_91_to_6m,,,,720,1040,808,1060,원본 빈칸
+Bills bought / 1935 Jan. 30,over_6_months,,,,808,1040,925,1060,원본 빈칸
+Bills bought / 1935 Feb. 27,date,Feb. 27,287,Feb. 27,95,1060,162,1078,OCR 그대로
+Bills bought / 1935 Feb. 27,total,5505,288,"5,505",303,1055,353,1080,OCR 그대로
+Bills bought / 1935 Feb. 27,within_15_days,3388,289,"3,388",395,1058,445,1081,OCR 그대로
+Bills bought / 1935 Feb. 27,days_16_30,702,290,702,500,1059,533,1078,OCR 그대로
+Bills bought / 1935 Feb. 27,days_31_60,704,291,704,590,1058,621,1079,OCR 그대로
+Bills bought / 1935 Feb. 27,days_61_90,711,292,711,679,1059,710,1079,OCR 그대로
+Bills bought / 1935 Feb. 27,days_91_to_6m,,,,720,1060,808,1080,원본 빈칸
+Bills bought / 1935 Feb. 27,over_6_months,,,,808,1060,925,1080,원본 빈칸
+Bills bought / 1935 Mar. 27,date,Mar. 27,293,Mar. 27,95,1076,163,1094,OCR 그대로
+Bills bought / 1935 Mar. 27,total,5306,294,"5,306",305,1076,352,1095,OCR 그대로
+Bills bought / 1935 Mar. 27,within_15_days,208,295,208,413,1075,445,1095,OCR 그대로
+Bills bought / 1935 Mar. 27,days_16_30,4042,296,"4,042",484,1074,533,1096,OCR 그대로
+Bills bought / 1935 Mar. 27,days_31_60,529,297,529,589,1075,621,1095,OCR 그대로
+Bills bought / 1935 Mar. 27,days_61_90,527,298,527,679,1075,710,1094,OCR 그대로
+Bills bought / 1935 Mar. 27,days_91_to_6m,,,,720,1076,808,1096,원본 빈칸
+Bills bought / 1935 Mar. 27,over_6_months,,,,808,1076,925,1096,원본 빈칸
+Bills bought / 1935 Apr. 24,date,Apr. 24,299,Apr. 24.,94,1092,164,1113,OCR 그대로
+Bills bought / 1935 Apr. 24,total,4696,300,"4,696",302,1089,354,1115,OCR 그대로
+Bills bought / 1935 Apr. 24,within_15_days,247,301,247,411,1090,446,1114,OCR 그대로
+Bills bought / 1935 Apr. 24,days_16_30,381,302,381,500,1091,533,1113,OCR 그대로
+Bills bought / 1935 Apr. 24,days_31_60,559,303,559,589,1091,622,1113,OCR 그대로
+Bills bought / 1935 Apr. 24,days_61_90,3509,304,"3,509",660,1090,711,1112,OCR 그대로
+Bills bought / 1935 Apr. 24,days_91_to_6m,,,,720,1092,808,1112,원본 빈칸
+Bills bought / 1935 Apr. 24,over_6_months,,,,808,1092,925,1112,원본 빈칸
+Bills bought / 1935 May 29,date,May 29,305,May 29.,92,1122,166,1147,OCR 그대로
+Bills bought / 1935 May 29,total,4700,306,"4,700",304,1123,353,1146,OCR 그대로
+Bills bought / 1935 May 29,within_15_days,959,307,959,411,1122,446,1146,OCR 그대로
+Bills bought / 1935 May 29,days_16_30,1997,308,"1,997",484,1123,533,1146,OCR 그대로
+Bills bought / 1935 May 29,days_31_60,1390,309,"1,390",573,1123,622,1146,OCR 그대로
+Bills bought / 1935 May 29,days_61_90,354,310,354,677,1123,711,1144,OCR 그대로
+Bills bought / 1935 May 29,days_91_to_6m,,,,720,1122,808,1142,원본 빈칸
+Bills bought / 1935 May 29,over_6_months,,,,808,1122,925,1142,원본 빈칸
+Bills bought / 1935 June 26,date,June 26,311,June 26.,91,1139,165,1163,확인 완료
+Bills bought / 1935 June 26,total,4690,312,"4,690",305,1141,352,1161,OCR 그대로
+Bills bought / 1935 June 26,within_15_days,870,313,870,412,1140,445,1161,OCR 그대로
+Bills bought / 1935 June 26,days_16_30,607,314,607,501,1140,533,1161,OCR 그대로
+Bills bought / 1935 June 26,days_31_60,714,315,714,589,1140,621,1161,OCR 그대로
+Bills bought / 1935 June 26,days_61_90,2499,316,"2,499",660,1139,711,1162,OCR 그대로
+Bills bought / 1935 June 26,days_91_to_6m,,,,720,1139,808,1159,원본 빈칸
+Bills bought / 1935 June 26,over_6_months,,,,808,1139,925,1159,원본 빈칸
+Bills bought / 1935 July 31,date,July 31,317,July 31,93,1158,161,1179,OCR 그대로
+Bills bought / 1935 July 31,total,4687,318,"4,687",304,1157,353,1179,OCR 그대로
+Bills bought / 1935 July 31,within_15_days,463,319,463,413,1158,445,1178,OCR 그대로
+Bills bought / 1935 July 31,days_16_30,566,320,566,501,1157,534,1179,OCR 그대로
+Bills bought / 1935 July 31,days_31_60,1350,321,"1,350",573,1157,622,1179,OCR 그대로
+Bills bought / 1935 July 31,days_61_90,2308,322,"2,308",661,1157,711,1179,OCR 그대로
+Bills bought / 1935 July 31,days_91_to_6m,,,,720,1158,808,1178,원본 빈칸
+Bills bought / 1935 July 31,over_6_months,,,,808,1158,925,1178,원본 빈칸
+Bills bought / 1935 Aug. 28,date,Aug. 28,323,Aug. 28.,95,1177,165,1195,OCR 그대로
+Bills bought / 1935 Aug. 28,total,4685,324,"4,685",303,1174,353,1197,OCR 그대로
+Bills bought / 1935 Aug. 28,within_15_days,898,325,898,411,1174,447,1197,OCR 그대로
+Bills bought / 1935 Aug. 28,days_16_30,2036,326,"2,036",481,1170,536,1199,OCR 그대로
+Bills bought / 1935 Aug. 28,days_31_60,502,327,502,588,1173,622,1197,OCR 그대로
+Bills bought / 1935 Aug. 28,days_61_90,1249,328,"1,249",661,1174,711,1196,OCR 그대로
+Bills bought / 1935 Aug. 28,days_91_to_6m,,,,720,1177,808,1197,원본 빈칸
+Bills bought / 1935 Aug. 28,over_6_months,,,,808,1177,925,1197,원본 빈칸
+Bills bought / 1935 Sept. 25,date,Sept. 25,329,Sept. 25.,94,1208,168,1229,OCR 그대로
+Bills bought / 1935 Sept. 25,total,4688,330,"4,688",303,1207,353,1229,OCR 그대로
+Bills bought / 1935 Sept. 25,within_15_days,280,331,280,413,1207,445,1227,OCR 그대로
+Bills bought / 1935 Sept. 25,days_16_30,572,332,572,500,1206,535,1229,OCR 그대로
+Bills bought / 1935 Sept. 25,days_31_60,1603,333,"1,603",572,1207,621,1229,OCR 그대로
+Bills bought / 1935 Sept. 25,days_61_90,2233,334,"2,233",661,1206,711,1229,OCR 그대로
+Bills bought / 1935 Sept. 25,days_91_to_6m,,,,720,1208,808,1228,원본 빈칸
+Bills bought / 1935 Sept. 25,over_6_months,,,,808,1208,925,1228,원본 빈칸
+Bills bought / 1935 Oct. 30,date,Oct. 30,335,Oct.30,95,1226,162,1245,OCR 그대로
+Bills bought / 1935 Oct. 30,total,4676,336,"4,676",302,1223,353,1248,OCR 그대로
+Bills bought / 1935 Oct. 30,within_15_days,165,337,165,413,1225,445,1246,OCR 그대로
+Bills bought / 1935 Oct. 30,days_16_30,682,338,682,501,1224,533,1245,OCR 그대로
+Bills bought / 1935 Oct. 30,days_31_60,521,339,521,589,1225,621,1246,OCR 그대로
+Bills bought / 1935 Oct. 30,days_61_90,3308,340,"3,308",661,1224,711,1247,OCR 그대로
+Bills bought / 1935 Oct. 30,days_91_to_6m,,,,720,1226,808,1246,원본 빈칸
+Bills bought / 1935 Oct. 30,over_6_months,,,,808,1226,925,1246,원본 빈칸
+Bills bought / 1935 Nov. 27,date,Nov. 27,341,Nov. 27.,94,1240,165,1262,OCR 그대로
+Bills bought / 1935 Nov. 27,total,4674,342,"4,674",305,1243,352,1262,OCR 그대로
+Bills bought / 1935 Nov. 27,within_15_days,532,343,532,413,1242,445,1262,OCR 그대로
+Bills bought / 1935 Nov. 27,days_16_30,1958,344,"1,958",483,1242,533,1264,OCR 그대로
+Bills bought / 1935 Nov. 27,days_31_60,713,345,713,589,1242,622,1264,OCR 그대로
+Bills bought / 1935 Nov. 27,days_61_90,1471,346,"1,471",662,1243,709,1262,OCR 그대로
+Bills bought / 1935 Nov. 27,days_91_to_6m,,,,720,1240,808,1260,원본 빈칸
+Bills bought / 1935 Nov. 27,over_6_months,,,,808,1240,925,1260,원본 빈칸
+Bills bought / 1935 Dec. 31,date,Dec. 31,347,Dec. 31,95,1261,162,1279,OCR 그대로
+Bills bought / 1935 Dec. 31,total,4656,348,"4,656",302,1256,353,1282,OCR 그대로
+Bills bought / 1935 Dec. 31,within_15_days,886,349,886,411,1258,446,1281,OCR 그대로
+Bills bought / 1935 Dec. 31,days_16_30,698,350,698,499,1258,534,1281,OCR 그대로
+Bills bought / 1935 Dec. 31,days_31_60,986,351,986,588,1258,623,1281,OCR 그대로
+Bills bought / 1935 Dec. 31,days_61_90,2086,352,"2,086",661,1259,711,1281,OCR 그대로
+Bills bought / 1935 Dec. 31,days_91_to_6m,,,,720,1261,808,1281,원본 빈칸
+Bills bought / 1935 Dec. 31,over_6_months,,,,808,1261,925,1281,원본 빈칸

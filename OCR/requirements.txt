@@ -1,0 +1,5 @@
+paddlepaddle==3.3.1
+paddleocr==3.8.0
+paddlex==3.8.0
+onnxruntime==1.32.0
+chardet<6

@@ -1,0 +1,42 @@
+[
+  {
+    "row": "Bills discounted / 1934 Mür. 28",
+    "column": "date",
+    "before": "Mür. 28",
+    "after": "Mar. 28",
+    "status": "수정",
+    "reason": "'a' 활자가 훼손됨. 월말 날짜 순서로 Mar. (AI 확대 대조)"
+  },
+  {
+    "row": "Bills discounted / 1934 Sept. 26",
+    "column": "within_15_days",
+    "before": "13707",
+    "after": "13767",
+    "status": "수정",
+    "reason": "AI 확대 대조, 행 합계와 일치"
+  },
+  {
+    "row": "Bills discounted / 1935 Nov. 27",
+    "column": "over_6_months",
+    "before": "28",
+    "after": "2",
+    "status": "수정",
+    "reason": "아래 행의 8과 한 상자로 합쳐 읽힘 (AI 확대 대조)"
+  },
+  {
+    "row": "Bills discounted / 1935 Dec. 31",
+    "column": "over_6_months",
+    "before": "",
+    "after": "8",
+    "status": "수정",
+    "reason": "위 행과 합쳐 읽혀 누락됨 (AI 확대 대조, 행 합계와 일치)"
+  },
+  {
+    "row": "Bills bought / 1935 June 26",
+    "column": "date",
+    "before": "June 26",
+    "after": "June 26",
+    "status": "확인 완료",
+    "reason": "원본 활자가 'Juno'처럼 보이나 June이 맞음 (2026-12-29 사람 확인)"
+  }
+]

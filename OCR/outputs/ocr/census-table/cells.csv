@@ -1,0 +1,36 @@
+﻿row,column,value,ocr_line_id,ocr_text,x1,y1,x2,y2,status
+"United States, with outlying possessions",area,"United States, with outlying possessions",7,"United States, with outlying possessions",93,119,515,142,OCR 그대로
+"United States, with outlying possessions",gross_area_sq_mi,3743306,8,"3,743,306",727,118,833,142,OCR 그대로
+"United States, with outlying possessions",population_1910,101115487,9,"101, 115, 487",909,118,1033,144,OCR 그대로
+"United States, exclusive of outlying possessions",area,"United States, exclusive of outlying possessions",10,"United States, exclusive of outlying possessions.",28,163,543,186,OCR 그대로
+"United States, exclusive of outlying possessions",gross_area_sq_mi,3026789,11,"3,026,789",726,161,833,188,OCR 그대로
+"United States, exclusive of outlying possessions",population_1910,91972266,12,"91, 972,266",922,163,1034,187,OCR 그대로
+Outlying possessions,area,Outlying possessions,13,Outlying possessions.,27,208,246,232,OCR 그대로
+Outlying possessions,gross_area_sq_mi,716517,14,"716,517",747,203,834,235,OCR 그대로
+Outlying possessions,population_1910,9143221,15,"9,143,221",929,204,1035,235,OCR 그대로
+Alaska,area,Alaska,16,Alaska.,69,251,149,275,OCR 그대로
+Alaska,gross_area_sq_mi,590884,17,"590,884",749,249,835,276,OCR 그대로
+Alaska,population_1910,64356,18,"64,356",963,251,1036,276,OCR 그대로
+Hawaii,area,Hawaii,19,Hawaii.,68,273,152,298,OCR 그대로
+Hawaii,gross_area_sq_mi,6449,20,"6,449",769,271,835,300,OCR 그대로
+Hawaii,population_1910,191909,21,"191,909",952,274,1035,299,OCR 그대로
+Porto Rico,area,Porto Rico,22,Porto Rico.,69,296,189,320,OCR 그대로
+Porto Rico,gross_area_sq_mi,3435,23,"3,435",769,294,837,323,OCR 그대로
+Porto Rico,population_1910,1118012,24,"1,118,012",930,297,1035,321,OCR 그대로
+Military and naval service abroad,area,Military and naval service abroad,25,Military and naval service abroad,69,319,424,342,OCR 그대로
+Military and naval service abroad,gross_area_sq_mi,,,,672,319,856,339,원본 빈칸
+Military and naval service abroad,population_1910,55608,26,"55,608",962,319,1034,343,OCR 그대로
+Philippine Islands,area,Philippine Islands,27,Philippine Islands.,69,340,274,365,OCR 그대로
+Philippine Islands,gross_area_sq_mi,115026,28,"115,026",748,338,834,366,OCR 그대로
+Philippine Islands,population_1910,7635426,29,"17,635,426",921,340,1035,365,수정
+Philippine Islands,note,1: Population in 1903,29,"17,635,426",921,340,1035,365,수정
+Panama Canal Zone,area,Panama Canal Zone,30,Panama Canal Zone,70,365,281,386,OCR 그대로
+Panama Canal Zone,gross_area_sq_mi,436,31,436,793,362,834,386,OCR 그대로
+Panama Canal Zone,population_1910,62810,32,"262,810",952,363,1035,388,수정
+Panama Canal Zone,note,2: Population in 1912,32,"262,810",952,363,1035,388,수정
+Guam (population estimated),area,Guam (population estimated),33,Guam (population estimated),69,385,377,409,OCR 그대로
+Guam (population estimated),gross_area_sq_mi,210,34,210,792,385,833,408,OCR 그대로
+Guam (population estimated),population_1910,9000,35,"9,000",971,386,1034,410,OCR 그대로
+Samoa (population estimated),area,Samoa (population estimated),36,Samoa (population estimated),69,408,383,432,OCR 그대로
+Samoa (population estimated),gross_area_sq_mi,77,37,77,802,406,834,431,OCR 그대로
+Samoa (population estimated),population_1910,6100,38,"6,100",971,406,1036,435,OCR 그대로
